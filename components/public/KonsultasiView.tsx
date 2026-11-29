@@ -130,17 +130,17 @@ export function KonsultasiView() {
             </a>
           </div>
 
-          <div className="rounded-2xl border border-gold/40 bg-champagne/40 p-5 text-xs leading-relaxed text-espresso-soft">
+          <div className="rounded-2xl border border-gold/40 bg-champagne p-5 text-xs leading-relaxed text-espresso-soft">
             <p className="font-semibold text-espresso flex items-center gap-1.5">
               <Sparkles className="h-4 w-4 text-gold-dark" aria-hidden="true" />
               Alur Konfirmasi &amp; Aktivasi Portal Klien
             </p>
             <p className="mt-1">
-              Setelah pengajuan diterima, tim planner kami mengonfirmasi tanggal melalui{" "}
-              <Link href="/admin" className="font-semibold text-gold-dark underline">
-                Panel Planner Kemari
-              </Link>{" "}
-              untuk menerbitkan Nomor Invoice &amp; PIN 6 digit Portal Klien Anda.
+              Setelah pengajuan diterima, tim Wedding Planner kami akan mengecek ketersediaan tanggal dan menghubungi Anda via WhatsApp. Setelah kesepakatan awal (DP), Anda akan menerima Nomor Invoice &amp; PIN 6 digit untuk masuk ke{" "}
+              <Link href="/login" className="font-semibold text-gold-dark underline">
+                Portal Klien Kemari
+              </Link>
+              .
             </p>
           </div>
         </div>
@@ -197,16 +197,10 @@ export function KonsultasiView() {
                   <span>Lanjut Konfirmasi via WhatsApp</span>
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
                 </a>
-                <Link
-                  href="/admin"
-                  className="inline-flex min-h-11 items-center gap-2 rounded-full border border-border-warm bg-ivory px-6 text-xs font-semibold uppercase tracking-wider text-espresso hover:border-gold"
-                >
-                  Lihat di Panel Admin
-                </Link>
                 <button
                   type="button"
                   onClick={() => setSubmitted(null)}
-                  className="inline-flex min-h-11 items-center rounded-full px-4 text-xs font-medium text-muted hover:text-espresso"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-full border border-border-warm bg-ivory px-6 text-xs font-semibold uppercase tracking-wider text-espresso transition hover:border-gold hover:bg-champagne"
                 >
                   Ajukan Jadwal Lain
                 </button>

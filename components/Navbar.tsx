@@ -50,11 +50,10 @@ export function Navbar() {
                   <Link
                     href={item.href}
                     aria-current={active ? "page" : undefined}
-                    className={`relative px-3.5 py-2 text-sm font-medium transition-colors ${
-                      active
-                        ? "text-gold-dark font-semibold after:absolute after:inset-x-3.5 after:bottom-0.5 after:h-0.5 after:bg-gold-dark"
-                        : "text-espresso-soft hover:text-espresso"
-                    }`}
+                    className={`relative px-3.5 py-2 text-sm font-medium transition-colors ${active
+                      ? "text-gold-dark font-semibold after:absolute after:inset-x-3.5 after:bottom-0.5 after:h-0.5 after:bg-gold-dark"
+                      : "text-espresso-soft hover:text-espresso"
+                      }`}
                   >
                     {item.label}
                   </Link>
@@ -72,7 +71,7 @@ export function Navbar() {
             className="inline-flex h-10 items-center gap-2 rounded-full border border-border-warm bg-white px-4 text-xs font-semibold uppercase tracking-wider text-espresso transition hover:border-gold hover:bg-champagne"
           >
             <KeyRound className="h-3.5 w-3.5 text-gold-dark" aria-hidden="true" />
-            Login Klien
+            Akses Portal
           </Link>
           <Link
             href="/konsultasi"
@@ -134,11 +133,10 @@ export function Navbar() {
                     href={item.href}
                     onClick={closePopover}
                     aria-current={active ? "page" : undefined}
-                    className={`flex min-h-11 items-center justify-between rounded-xl px-3 py-2 text-sm font-medium ${
-                      active
-                        ? "bg-champagne font-semibold text-gold-dark border-l-2 border-gold-dark"
-                        : "text-espresso-soft hover:bg-ivory"
-                    }`}
+                    className={`flex min-h-11 items-center justify-between rounded-xl px-3 py-2 text-sm font-medium ${active
+                      ? "bg-champagne font-semibold text-gold-dark border-l-2 border-gold-dark"
+                      : "text-espresso-soft hover:bg-ivory"
+                      }`}
                   >
                     <span>{item.label}</span>
                   </Link>

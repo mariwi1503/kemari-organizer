@@ -46,7 +46,7 @@ export function computeProjectReadiness(
   return Math.round((milestoneScore * 0.4 + taskScore * 0.6) * 100);
 }
 
-export const ADMIN_WA_NUMBER = "6281234567890";
+export const ADMIN_WA_NUMBER = "6285338714313";
 
 export function buildWhatsAppLink(phone: string, text: string): string {
   const digits = phone.replace(/\D/g, "");
